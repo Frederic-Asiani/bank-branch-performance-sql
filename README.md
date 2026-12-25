@@ -78,3 +78,9 @@ Ou ouvrir `banque_demo.sqlite` dans DB Browser for SQLite, DBeaver ou Python sql
 
 ---
 **Freddy Asiani** · Finance & politiques publiques · [LinkedIn](https://www.linkedin.com/in/freddy-asiani/) · [Portfolio](https://frederic-asiani.github.io/index.html)
+
+## Contrôle qualité & périmètre / Quality review
+
+Des activités et instantanés antérieurs à l’acquisition du client ont été signalés. La période 1er juillet–30 septembre couvre 92 jours inclus ; les titulaires de comptes forment un sous-ensemble des clients.
+
+[Contrôles réalisés, limites et améliorations](https://frederic-asiani.github.io/projets/03-agences-clientele/#qualite).
