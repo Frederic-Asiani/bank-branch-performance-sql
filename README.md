@@ -1,3 +1,44 @@
+![Bank branch performance — Freddy Asiani](docs/banner.svg)
+
+# Performance des agences & segmentation
+
+**Comment comparer les agences sans confondre volume de dépôts, revenus de commissions et contribution opérationnelle ?**
+
+[Portfolio Studio 2027](https://frederic-asiani.github.io/index.html) · [Laboratoire SQL interactif](https://frederic-asiani.github.io/projets/03-agences-clientele/) · [Code SQL](analyses.sql) · [Résultats](resultats_valides.json)
+
+> Étude de démonstration : toutes les données et tous les résultats ci-dessous sont synthétiques, sans affiliation à une institution réelle.
+
+| 7 | 300 | 13,13 % |
+| :---: | :---: | :---: |
+| agences | clients fictifs | dépôts des 10 premiers clients |
+
+## Résultat et décision
+
+Les dix premiers clients représentent 13,13 % des dépôts de septembre (1 861 219,55 USD au total). À interpréter comme une mesure de concentration simulée, non comme un benchmark bancaire.
+
+## Approche analytique
+
+Agrégations, CTE, jointures, COUNT DISTINCT, LAG, segmentation CASE WHEN.
+
+- [Schéma relationnel](schema.sql) : grain et intégrité des tables.
+- [Requêtes SQL](analyses.sql) : 6 analyses métier exécutées.
+- [Résultats calculés](resultats_valides.json) : éléments contrôlables et reproductibles.
+- [Données CSV](data/) et [base SQLite](banque_demo.sqlite) : réutilisation pédagogique.
+
+## Reproduire
+
+```bash
+git clone https://github.com/Frederic-Asiani/bank-branch-performance-sql.git
+cd bank-branch-performance-sql
+sqlite3 banque_demo.sqlite < analyses.sql
+```
+
+## English summary
+
+Branch performance, deposit growth, fee contribution and customer segmentation. This is a reproducible educational case built with synthetic data. Results are not claims about actual client performance. 6 queries, schema, CSV exports and computed results are included.
+
+<details><summary>Documentation technique d'origine / Original technical notes</summary>
+
 # Performance des agences et segmentation de clientèle
 
 **Cas pratique SQL réalisé, exécuté et validé sur SQLite 3 (données entièrement synthétiques).**
@@ -31,3 +72,9 @@ Ou ouvrir `banque_demo.sqlite` dans DB Browser for SQLite, DBeaver ou Python sql
 - Toute alerte, probabilité, performance, ou métrique s'applique exclusivement aux données simulées.
 - Aucune donnée bancaire réelle ni partenariat avec une banque n'est revendiqué.
 - Moteur SQL testé : **SQLite 3.46**, requêtes adaptables à MySQL 8 (notamment dates et fonctions).
+
+
+</details>
+
+---
+**Freddy Asiani** · Finance & politiques publiques · [LinkedIn](https://www.linkedin.com/in/freddy-asiani/) · [Portfolio](https://frederic-asiani.github.io/index.html)
