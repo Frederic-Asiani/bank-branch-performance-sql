@@ -1,1 +1,11 @@
-<svg xmlns="http://www.w3.org/2000/svg" width="1120" height="252" viewBox="0 0 1120 252" role="img" aria-labelledby="title"><title id="title">Bank branch performance | Freddy Asiani</title><rect width="1120" height="252" rx="18" fill="#101820"/><path d="M0 223H1120V252H0Z" fill="#00b9d9"/><path d="M795 0H1120V223H795Z" fill="#132c37"/><g stroke="#294955" stroke-width="1"><path d="M820 54H1090M820 92H1090M820 130H1090M820 168H1090"/></g><g fill="#00d4ef"><rect x="836" y="145" width="36" height="52" rx="3"/><rect x="889" y="118" width="36" height="79" rx="3"/><rect x="942" y="90" width="36" height="107" rx="3"/><rect x="995" y="62" width="36" height="135" rx="3"/></g><text x="47" y="52" fill="#52d9e9" font-family="Arial,sans-serif" font-size="17" letter-spacing="3">FINANCE / BANQUE · CASE 03</text><text x="47" y="115" fill="#fff" font-family="Arial,sans-serif" font-weight="700" font-size="39">Bank branch performance</text><text x="49" y="156" fill="#bbccd1" font-family="Arial,sans-serif" font-size="20">Freddy Asiani  |  Data Analytics Studio</text><text x="49" y="194" fill="#52d9e9" font-family="Arial,sans-serif" font-size="16">6 SQL QUERIES · SQLITE · SYNTHETIC DATA</text><text x="48" y="243" fill="#101820" font-family="Arial,sans-serif" font-weight="bold" font-size="13" letter-spacing="2">DES DONNÉES AUX DÉCISIONS</text></svg>
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="252" viewBox="0 0 1200 252" role="img" aria-labelledby="title desc">
+<title id="title">Performance des agences | Freddy Asiani</title>
+<desc id="desc">FINANCE / BANQUE · SQL 03. SQLite · Données synthétiques · Segmentation.</desc>
+<rect x="1" y="1" width="1198" height="250" fill="#fafaf8" stroke="#ced8da" stroke-width="2"/>
+<rect width="1200" height="7" fill="#007b91"/>
+<text x="54" y="49" font-family="Arial, sans-serif" font-size="18" letter-spacing="1.8" font-weight="600" fill="#006f85">FINANCE / BANQUE · SQL 03</text>
+<text x="51" y="112" font-family="Georgia, 'Times New Roman', serif" font-size="48" fill="#202a30">Performance des agences</text>
+<text x="54" y="154" font-family="Arial, sans-serif" font-size="22" font-weight="600" fill="#006f85">Freddy Asiani · Finance &amp; politiques publiques</text>
+<path d="M54 181H1146" stroke="#cdd6d8" stroke-width="1.5"/>
+<text x="54" y="216" font-family="Arial, sans-serif" font-size="19" fill="#4e5c62">SQLite · Données synthétiques · Segmentation</text>
+</svg>
